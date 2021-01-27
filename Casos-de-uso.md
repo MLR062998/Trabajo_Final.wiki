@@ -7,8 +7,7 @@ Los diagramas de caso de uso modelan la funcionalidad del sistema usando actores
 Un diagrama de caso de uso contiene los símbolos del actor y del caso de uso, junto con líneas conectoras. Los actores son similares a las entidades externas; existen fuera del sistema. El término actor se refiere a un rol específico de un usuario del sistema.
 
 
-
-
+![](file:///C:/Users/MANUEL/Desktop/casodeuso.png)
 
 
 
